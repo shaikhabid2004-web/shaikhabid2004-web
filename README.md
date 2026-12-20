@@ -10,7 +10,7 @@ MCA final-year student at **Sanjivani University, Kopargaon, Maharashtra**. I bu
 
 ## 🚀 Flagship Project — BoneSense AI
 
-**[BoneSense AI — Fracture Screening Research Prototype](https://github.com/shaikhabid2004-web/Ai-Fracture-Detection)**
+**[BoneSense AI — Fracture Screening Research Prototype](https://github.com/shaikhabid2004-web/Ai-Fracture-Detection)** · **[▶ Live Demo](https://bonesense-fracture-ai.onrender.com/)** (free tier, first load ~1 min)
 
 An educational deep-learning workstation that screens bone X-rays for possible fractures and shows *where* the model is looking, instead of only giving a label.
 
